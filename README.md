@@ -1,3 +1,16 @@
+# Firebase Auth App
+
+## Features
+- Google Login (Firebase)
+- Session handling with TTL
+- Protected Dashboard Route
+- Auto login on refresh
+
+## Tech Stack
+- React
+- Firebase
+- Tailwind CSS
+
 # React + Vite
 
 This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
